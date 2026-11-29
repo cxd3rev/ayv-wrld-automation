@@ -30,7 +30,7 @@ Think of it like a shared house. Avyro will be the first room you furnish.
 
 | Tool | Why it is here |
 | --- | --- |
-| Next.js | Website + app in one project, ready for Vercel |
+| Next.js | Website + app in one project, ready for any Node.js host |
 | TypeScript | Catches mistakes while you type |
 | Tailwind CSS | Shared visual style without extra CSS files |
 | Supabase | Database, login, and security rules |
@@ -145,11 +145,11 @@ What should work after Supabase is configured:
 5. Use the product switcher (Avyro is ready as a placeholder, the others say Coming soon)
 6. Log out and log back in
 
-## 10. Deploy to Vercel
+## 10. Deploy
 
 1. Push this project to GitHub.
-2. Import the repo in [Vercel](https://vercel.com).
-3. Add the same environment variables in the Vercel project settings.
+2. Import the repo at a Node.js host.
+3. Add the same environment variables in the host's settings.
 4. Set `NEXT_PUBLIC_APP_URL` to your live domain, for example `https://ayvwrld.com`.
 5. In Supabase, add that domain to Site URL and Redirect URLs.
 6. In Stripe, add a live webhook pointing at `https://your-domain/api/stripe/webhook`.
